@@ -1,0 +1,9 @@
+# length 8, pattern 6, from len8_pool_13.sol
+E_12_13
+E_12_22
+E_13_23
+E_22_32
+E_23_24
+E_24_34
+E_30_31
+E_31_32

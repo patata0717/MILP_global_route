@@ -1,0 +1,8 @@
+# length 7, pattern 13, from len7_pool_6.sol
+E_78_79
+E_78_88
+E_85_86
+E_85_95
+E_86_87
+E_87_88
+E_95_96

@@ -1,0 +1,143 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='1060' height='1120' viewBox='0 0 1060 1120'>
+<rect x='0' y='0' width='1060' height='1120' fill='white'/>
+<text x='530' y='40' text-anchor='middle' font-size='32' fill='black'>gr3_10_10 net19</text>
+<g stroke='#dddddd' stroke-width='2'>
+<line x1='80' y1='1040' x2='80' y2='140'/>
+<line x1='180' y1='1040' x2='180' y2='140'/>
+<line x1='280' y1='1040' x2='280' y2='140'/>
+<line x1='380' y1='1040' x2='380' y2='140'/>
+<line x1='480' y1='1040' x2='480' y2='140'/>
+<line x1='580' y1='1040' x2='580' y2='140'/>
+<line x1='680' y1='1040' x2='680' y2='140'/>
+<line x1='780' y1='1040' x2='780' y2='140'/>
+<line x1='880' y1='1040' x2='880' y2='140'/>
+<line x1='980' y1='1040' x2='980' y2='140'/>
+<line x1='80' y1='1040' x2='980' y2='1040'/>
+<line x1='80' y1='940' x2='980' y2='940'/>
+<line x1='80' y1='840' x2='980' y2='840'/>
+<line x1='80' y1='740' x2='980' y2='740'/>
+<line x1='80' y1='640' x2='980' y2='640'/>
+<line x1='80' y1='540' x2='980' y2='540'/>
+<line x1='80' y1='440' x2='980' y2='440'/>
+<line x1='80' y1='340' x2='980' y2='340'/>
+<line x1='80' y1='240' x2='980' y2='240'/>
+<line x1='80' y1='140' x2='980' y2='140'/>
+</g>
+<g stroke='black' stroke-width='8' stroke-linecap='round'>
+<line x1='80' y1='140' x2='180' y2='140'/>
+<line x1='180' y1='140' x2='280' y2='140'/>
+<line x1='280' y1='140' x2='380' y2='140'/>
+<line x1='380' y1='140' x2='480' y2='140'/>
+<line x1='80' y1='640' x2='80' y2='540'/>
+<line x1='80' y1='540' x2='80' y2='440'/>
+<line x1='80' y1='440' x2='80' y2='340'/>
+<line x1='80' y1='340' x2='80' y2='240'/>
+<line x1='80' y1='240' x2='80' y2='140'/>
+</g>
+<g stroke='black' stroke-width='3' fill='white'>
+<circle cx='80' cy='1040' r='12'/>
+<circle cx='180' cy='1040' r='12'/>
+<circle cx='280' cy='1040' r='12'/>
+<circle cx='380' cy='1040' r='12'/>
+<circle cx='480' cy='1040' r='12'/>
+<circle cx='580' cy='1040' r='12'/>
+<circle cx='680' cy='1040' r='12'/>
+<circle cx='780' cy='1040' r='12'/>
+<circle cx='880' cy='1040' r='12'/>
+<circle cx='980' cy='1040' r='12'/>
+<circle cx='80' cy='940' r='12'/>
+<circle cx='180' cy='940' r='12'/>
+<circle cx='280' cy='940' r='12'/>
+<circle cx='380' cy='940' r='12'/>
+<circle cx='480' cy='940' r='12'/>
+<circle cx='580' cy='940' r='12'/>
+<circle cx='680' cy='940' r='12'/>
+<circle cx='780' cy='940' r='12'/>
+<circle cx='880' cy='940' r='12'/>
+<circle cx='980' cy='940' r='12'/>
+<circle cx='80' cy='840' r='12'/>
+<circle cx='180' cy='840' r='12'/>
+<circle cx='280' cy='840' r='12'/>
+<circle cx='380' cy='840' r='12'/>
+<circle cx='480' cy='840' r='12'/>
+<circle cx='580' cy='840' r='12'/>
+<circle cx='680' cy='840' r='12'/>
+<circle cx='780' cy='840' r='12'/>
+<circle cx='880' cy='840' r='12'/>
+<circle cx='980' cy='840' r='12'/>
+<circle cx='80' cy='740' r='12'/>
+<circle cx='180' cy='740' r='12'/>
+<circle cx='280' cy='740' r='12'/>
+<circle cx='380' cy='740' r='12'/>
+<circle cx='480' cy='740' r='12'/>
+<circle cx='580' cy='740' r='12'/>
+<circle cx='680' cy='740' r='12'/>
+<circle cx='780' cy='740' r='12'/>
+<circle cx='880' cy='740' r='12'/>
+<circle cx='980' cy='740' r='12'/>
+<circle cx='80' cy='640' r='12'/>
+<circle cx='180' cy='640' r='12'/>
+<circle cx='280' cy='640' r='12'/>
+<circle cx='380' cy='640' r='12'/>
+<circle cx='480' cy='640' r='12'/>
+<circle cx='580' cy='640' r='12'/>
+<circle cx='680' cy='640' r='12'/>
+<circle cx='780' cy='640' r='12'/>
+<circle cx='880' cy='640' r='12'/>
+<circle cx='980' cy='640' r='12'/>
+<circle cx='80' cy='540' r='12'/>
+<circle cx='180' cy='540' r='12'/>
+<circle cx='280' cy='540' r='12'/>
+<circle cx='380' cy='540' r='12'/>
+<circle cx='480' cy='540' r='12'/>
+<circle cx='580' cy='540' r='12'/>
+<circle cx='680' cy='540' r='12'/>
+<circle cx='780' cy='540' r='12'/>
+<circle cx='880' cy='540' r='12'/>
+<circle cx='980' cy='540' r='12'/>
+<circle cx='80' cy='440' r='12'/>
+<circle cx='180' cy='440' r='12'/>
+<circle cx='280' cy='440' r='12'/>
+<circle cx='380' cy='440' r='12'/>
+<circle cx='480' cy='440' r='12'/>
+<circle cx='580' cy='440' r='12'/>
+<circle cx='680' cy='440' r='12'/>
+<circle cx='780' cy='440' r='12'/>
+<circle cx='880' cy='440' r='12'/>
+<circle cx='980' cy='440' r='12'/>
+<circle cx='80' cy='340' r='12'/>
+<circle cx='180' cy='340' r='12'/>
+<circle cx='280' cy='340' r='12'/>
+<circle cx='380' cy='340' r='12'/>
+<circle cx='480' cy='340' r='12'/>
+<circle cx='580' cy='340' r='12'/>
+<circle cx='680' cy='340' r='12'/>
+<circle cx='780' cy='340' r='12'/>
+<circle cx='880' cy='340' r='12'/>
+<circle cx='980' cy='340' r='12'/>
+<circle cx='80' cy='240' r='12'/>
+<circle cx='180' cy='240' r='12'/>
+<circle cx='280' cy='240' r='12'/>
+<circle cx='380' cy='240' r='12'/>
+<circle cx='480' cy='240' r='12'/>
+<circle cx='580' cy='240' r='12'/>
+<circle cx='680' cy='240' r='12'/>
+<circle cx='780' cy='240' r='12'/>
+<circle cx='880' cy='240' r='12'/>
+<circle cx='980' cy='240' r='12'/>
+<circle cx='80' cy='140' r='12'/>
+<circle cx='180' cy='140' r='12'/>
+<circle cx='280' cy='140' r='12'/>
+<circle cx='380' cy='140' r='12'/>
+<circle cx='480' cy='140' r='12'/>
+<circle cx='580' cy='140' r='12'/>
+<circle cx='680' cy='140' r='12'/>
+<circle cx='780' cy='140' r='12'/>
+<circle cx='880' cy='140' r='12'/>
+<circle cx='980' cy='140' r='12'/>
+</g>
+<g stroke='black' stroke-width='2' fill='red'>
+<circle cx='480' cy='140' r='18'/>
+<circle cx='80' cy='640' r='18'/>
+</g>
+</svg>

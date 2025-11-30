@@ -1,0 +1,8 @@
+GridMap 4 4
+routing_capacity 1
+num_of_nets 3
+
+// nets
+net1 (2 3) (0 0)
+net2 (0 2) (3 0)
+net3 (1 0) (1 3)

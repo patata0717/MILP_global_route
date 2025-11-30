@@ -1,0 +1,5 @@
+# length 4, pattern 2, from len4_pool_1.sol
+E_21_22
+E_22_32
+E_32_42
+E_41_42

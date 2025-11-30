@@ -1,0 +1,8 @@
+# length 7, pattern 4, from len7_pool_11.sol
+E_24_25
+E_24_34
+E_25_26
+E_33_34
+E_33_43
+E_43_44
+E_44_54

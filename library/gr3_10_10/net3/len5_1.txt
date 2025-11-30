@@ -1,0 +1,6 @@
+# length 5, pattern 1, from len5_pool_0.sol
+E_49_59
+E_59_69
+E_69_79
+E_77_78
+E_78_79

@@ -1,0 +1,4 @@
+# testcase sample1_3_3, net 2, from len3_pool_0.sol, wirelength = 3.0
+E_00_10
+E_10_20
+E_20_21

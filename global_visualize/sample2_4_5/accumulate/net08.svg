@@ -1,0 +1,40 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='560' height='520' viewBox='0 0 560 520'>
+<rect x='0' y='0' width='560' height='520' fill='white'/>
+<text x='280' y='40' text-anchor='middle' font-size='32' fill='black'>sample2_4_5 accumulated up to net8</text>
+<g stroke='#eeeeee' stroke-width='2'>
+<line x1='80' y1='440' x2='80' y2='140'/>
+<line x1='180' y1='440' x2='180' y2='140'/>
+<line x1='280' y1='440' x2='280' y2='140'/>
+<line x1='380' y1='440' x2='380' y2='140'/>
+<line x1='480' y1='440' x2='480' y2='140'/>
+<line x1='80' y1='440' x2='480' y2='440'/>
+<line x1='80' y1='340' x2='480' y2='340'/>
+<line x1='80' y1='240' x2='480' y2='240'/>
+<line x1='80' y1='140' x2='480' y2='140'/>
+</g>
+<g stroke-linecap='round'>
+<line x1='80' y1='440' x2='180' y2='440' stroke='#FFC8C8' stroke-width='6'/>
+<line x1='180' y1='440' x2='280' y2='440' stroke='#FFC8C8' stroke-width='6'/>
+<line x1='280' y1='440' x2='380' y2='440' stroke='#E3CEB2' stroke-width='8'/>
+<line x1='380' y1='440' x2='480' y2='440' stroke='#E3CEB2' stroke-width='8'/>
+<line x1='80' y1='340' x2='180' y2='340' stroke='#E3CEB2' stroke-width='8'/>
+<line x1='180' y1='340' x2='280' y2='340' stroke='#8EE06F' stroke-width='10'/>
+<line x1='280' y1='340' x2='380' y2='340' stroke='#E3CEB2' stroke-width='8'/>
+<line x1='380' y1='340' x2='480' y2='340' stroke='#E3CEB2' stroke-width='8'/>
+<line x1='280' y1='240' x2='380' y2='240' stroke='#FFC8C8' stroke-width='6'/>
+<line x1='80' y1='140' x2='180' y2='140' stroke='#FFC8C8' stroke-width='6'/>
+<line x1='180' y1='140' x2='280' y2='140' stroke='#E3CEB2' stroke-width='8'/>
+<line x1='280' y1='140' x2='380' y2='140' stroke='#FFC8C8' stroke-width='6'/>
+<line x1='380' y1='140' x2='480' y2='140' stroke='#FFC8C8' stroke-width='6'/>
+<line x1='80' y1='340' x2='80' y2='240' stroke='#FFC8C8' stroke-width='6'/>
+<line x1='180' y1='340' x2='180' y2='240' stroke='#FFC8C8' stroke-width='6'/>
+<line x1='280' y1='440' x2='280' y2='340' stroke='#00FF00' stroke-width='12'/>
+<line x1='280' y1='340' x2='280' y2='240' stroke='#E3CEB2' stroke-width='8'/>
+<line x1='280' y1='240' x2='280' y2='140' stroke='#E3CEB2' stroke-width='8'/>
+<line x1='380' y1='440' x2='380' y2='340' stroke='#FFC8C8' stroke-width='6'/>
+<line x1='380' y1='340' x2='380' y2='240' stroke='#FFC8C8' stroke-width='6'/>
+<line x1='480' y1='440' x2='480' y2='340' stroke='#E3CEB2' stroke-width='8'/>
+<line x1='480' y1='340' x2='480' y2='240' stroke='#E3CEB2' stroke-width='8'/>
+<line x1='480' y1='240' x2='480' y2='140' stroke='#FFC8C8' stroke-width='6'/>
+</g>
+</svg>
